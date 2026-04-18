@@ -1,0 +1,50 @@
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Sensitive / internal files
+webcopy-origin.txt
+*.env
+.env.*
+!.env.example
+
+# Node (if ever added)
+node_modules/
+package-lock.json
+
+# Python (if ever added)
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+
+# Build output
+dist/
+build/
+out/
+
+# Credentials
+*adminsdk*.json
+*serviceAccount*.json
+*.pem
+*.key
